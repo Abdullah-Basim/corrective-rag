@@ -1,0 +1,24 @@
+Zero-Day Vulnerabilities
+
+A zero-day vulnerability is a software flaw that is unknown to the vendor responsible for
+fixing it. The name refers to the fact that the vendor has had zero days to produce a patch,
+because they did not know the flaw existed until it was discovered, whether by a security
+researcher, a criminal group, or a government agency. A zero-day exploit is the actual piece
+of code or technique that takes advantage of that flaw before a fix is available, and a
+zero-day attack is the act of using that exploit against a real target.
+
+Zero-days are especially dangerous because standard defenses that rely on known signatures,
+such as traditional antivirus software, have nothing to match against; the attack is, by
+definition, something nobody has documented yet. They are also valuable: a working zero-day
+exploit for a widely used piece of software can be worth a significant amount of money on
+both legitimate bug-bounty markets and underground criminal markets, and are sometimes
+stockpiled by intelligence agencies rather than reported to the vendor.
+
+Once a vendor learns of a zero-day, typically through responsible disclosure from a
+researcher, it becomes a race to release a patch before attackers widely exploit it; after a
+patch exists, the same flaw is simply called a known vulnerability, and the risk shifts to
+organizations that are slow to apply the update. Defenses that reduce zero-day risk include
+behavior-based detection (watching for what a program does rather than matching it to a
+known signature), network segmentation to limit how far an attacker can move after an
+initial breach, and keeping an inventory of software so a patch can be applied quickly once
+it is released.

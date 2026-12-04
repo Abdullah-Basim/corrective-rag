@@ -1,0 +1,25 @@
+Incident Response
+
+Incident response is the structured process an organization follows when it detects a
+security breach or suspects one has occurred, with the goal of limiting damage, restoring
+normal operations, and learning from the event. Most frameworks describe it as a cycle with
+several phases rather than a single step.
+
+Preparation happens before any incident: writing a response plan, defining who is on the
+response team and how to reach them at any hour, and setting up logging and monitoring so
+that an incident can actually be detected in the first place. Detection and analysis is the
+phase where an alert, an unusual log entry, or an external report is investigated to confirm
+whether a real incident is underway and to understand its scope. Containment stops the
+incident from getting worse, for example by isolating an infected machine from the network,
+while trying to preserve evidence rather than simply wiping the system immediately.
+Eradication removes the actual cause, such as deleting malware or closing the vulnerability
+that was exploited, and recovery restores affected systems to normal operation, carefully,
+so that the same compromise is not simply reintroduced from a backup taken after the breach
+began.
+
+The final phase, often skipped under time pressure but considered essential, is the
+post-incident review: a plain record of what happened, how it was detected, how long each phase
+took, and what should change in the preparation phase to prevent or more quickly catch a
+similar incident next time. Organizations that treat every incident as a source of lessons,
+rather than only as a crisis to survive, tend to improve their security posture far faster
+than those that do not.

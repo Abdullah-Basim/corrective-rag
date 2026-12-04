@@ -1,0 +1,24 @@
+Virtual Private Networks
+
+A virtual private network, or VPN, creates an encrypted tunnel between a user's device and a
+VPN server, so that all traffic passing through it is hidden from anyone observing the
+network in between, such as an internet service provider or someone on the same public
+Wi-Fi hotspot. Once the tunnel is established, the user's traffic appears, from the outside
+internet's point of view, to originate from the VPN server rather than from the user's own
+device and location.
+
+A site-to-site VPN connects two whole networks, such as a company's head office and a branch
+office, so that machines on either side can communicate as if they were on one private
+network, which is the classic corporate use case. A remote-access VPN instead connects a
+single device, such as an employee's laptop, into a private company network from wherever
+that employee happens to be, commonly used so remote workers can reach internal systems that
+are not exposed to the public internet.
+
+Common VPN protocols include IPsec, which operates at the network layer and is widely used
+for site-to-site connections, and the newer WireGuard protocol, which uses modern
+cryptography and a much smaller codebase, making it faster and easier to audit for security
+flaws. OpenVPN remains popular because it is open source and highly configurable. A VPN
+protects data in transit and can mask a user's IP address and physical location from the
+destination server, but it does not protect against malware already on the device, and the
+VPN provider itself is able to see the user's real traffic, which is why the provider's own
+trustworthiness and logging policy matters.

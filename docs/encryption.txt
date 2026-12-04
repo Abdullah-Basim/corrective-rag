@@ -1,0 +1,23 @@
+Encryption
+
+Encryption transforms readable data, called plaintext, into an unreadable form called
+ciphertext, using a mathematical algorithm and a key. Only someone holding the correct key
+can reverse the process and recover the original data. Encryption protects data both at
+rest, such as a file on a laptop's disk, and in transit, such as a request traveling over
+the internet.
+
+There are two main families of encryption. Symmetric encryption uses the same key to
+encrypt and decrypt; it is fast and efficient, and algorithms such as AES (Advanced
+Encryption Standard) are the standard choice for bulk data. Its weakness is key
+distribution: both parties must already share the same secret key through some secure
+channel before they can communicate. Asymmetric encryption, also called public-key
+encryption, uses a mathematically linked pair of keys: a public key that anyone can use to
+encrypt a message, and a private key, known only to the recipient, that is needed to decrypt
+it. RSA and elliptic-curve cryptography are the most common asymmetric algorithms.
+
+In practice, most secure systems use both together in a hybrid scheme: asymmetric
+encryption is used once, at the start of a session, to safely exchange a random symmetric
+key, and all the actual data that follows is encrypted with that much faster symmetric key.
+This is exactly how HTTPS (TLS) protects web traffic. Hashing is a related but distinct
+concept: a one-way function that turns data into a fixed-size fingerprint with no key and no
+way to reverse it, used for things like verifying a password without storing it.

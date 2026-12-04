@@ -1,0 +1,23 @@
+Social Engineering
+
+Social engineering is the practice of manipulating a person, rather than a piece of
+technology, into taking an action or revealing information that compromises security. It
+works because even a perfectly configured technical system still has a human somewhere in
+the loop who can be persuaded, pressured, or deceived. Phishing is the most common
+technology-assisted form of social engineering, but many techniques involve no computer at
+all.
+
+Pretexting is the creation of a fabricated scenario, such as impersonating IT support or a
+senior executive, to convince a target to act. Baiting offers something enticing, like a USB
+drive labeled "salary information" left in a parking lot, counting on curiosity to make
+someone plug it into a company computer. Tailgating, also called piggybacking, is physically
+following an authorized employee through a secured door without presenting credentials of
+one's own, relying on politeness or a reluctance to challenge a stranger. Quid pro quo
+attacks offer a service, such as fake technical support, in exchange for information or
+access.
+
+Social engineering is effective because it exploits ordinary human instincts: the desire to
+be helpful, respect for authority, urgency, and trust in familiar brands or colleagues.
+Defense therefore relies less on technology and more on training: teaching staff to verify
+unusual requests through a separate communication channel, to be suspicious of urgency, and
+to feel empowered to say no or escalate a request rather than comply out of social pressure.

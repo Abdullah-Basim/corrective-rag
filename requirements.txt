@@ -1,0 +1,12 @@
+numpy<2
+torch==2.2.2
+transformers==4.44.2
+tokenizers<0.20
+sentence-transformers==3.0.1
+huggingface_hub<1.0
+
+# Pins matter here: sentence-transformers 6.x requires transformers 5.x, which in turn
+# requires torch 2.4+ features (torch.distributed.pipelining) that do not exist in torch
+# 2.2.2 (the last torch release with official x86 macOS wheels) -- importing it crashes
+# with `NameError: name 'nn' is not defined` inside transformers' own pipeline_parallel
+# module. This exact trio is verified working together on Python 3.12 / torch 2.2.2.

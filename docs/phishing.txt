@@ -1,0 +1,21 @@
+Phishing
+
+Phishing is a social engineering attack in which an attacker impersonates a trustworthy
+entity, usually by email, text message, or a fake website, to trick a victim into revealing
+sensitive information such as passwords, credit card numbers, or one-time codes. The name
+is a deliberate play on "fishing": the attacker casts many lures and only needs a small
+fraction of targets to bite.
+
+Common forms include spear phishing, which targets a specific named individual using
+personal details gathered in advance; whaling, which targets senior executives; and smishing
+and vishing, which use SMS text messages and phone calls instead of email. A typical phishing
+email creates urgency ("your account will be suspended") and includes a link to a cloned
+login page that captures whatever the victim types.
+
+Technical defenses include email authentication standards such as SPF, DKIM, and DMARC,
+which let a receiving mail server verify that a message really came from the domain it
+claims to be from. User-side defenses include checking the actual sender address rather than
+the display name, hovering over links before clicking to see the real destination URL, and
+never entering a password after following a link from an unsolicited message. Multi-factor
+authentication limits the damage of a successful phishing attack because a stolen password
+alone is no longer enough to log in.

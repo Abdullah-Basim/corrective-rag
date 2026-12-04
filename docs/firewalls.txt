@@ -1,0 +1,23 @@
+Firewalls
+
+A firewall is a network security device or piece of software that monitors incoming and
+outgoing traffic and decides whether to allow or block it based on a configured set of
+rules. The simplest kind, a packet-filtering firewall, inspects each packet's source and
+destination address and port number against a rule list, with no memory of past traffic.
+
+A stateful firewall improves on this by tracking the state of active connections, so it can
+tell that an incoming packet is a legitimate reply to a request the internal network already
+sent, rather than an unsolicited connection attempt. A next-generation firewall goes further
+still, inspecting the actual content of traffic (deep packet inspection) and incorporating
+intrusion prevention, application awareness, and sometimes threat intelligence feeds.
+
+Firewalls can sit at the network perimeter, protecting an entire internal network from the
+internet, or on an individual host, protecting a single machine regardless of which network
+it joins. A web application firewall is a specialized variant placed in front of a web
+server to filter out attacks such as SQL injection and cross-site scripting before they
+reach the application code.
+
+A firewall is not a complete security solution by itself. It controls which connections are
+allowed, but it does not inspect for malware inside an already-permitted connection, and it
+offers no protection against an attacker who is tricked into being let in, such as through
+phishing.

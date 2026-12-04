@@ -1,0 +1,24 @@
+Ransomware
+
+Ransomware is a category of malware that encrypts a victim's files and then demands payment
+in exchange for the decryption key needed to recover them. Modern ransomware groups
+frequently add a second layer of pressure called double extortion: before encrypting the
+files, they quietly copy sensitive data out of the network, and threaten to publish it
+publicly if the ransom is not paid, which defeats the simple defense of restoring from
+backup without paying, since the stolen data would still be at risk of leaking.
+
+Ransomware typically enters a network through phishing emails, an exposed remote-desktop
+service with a weak password, or an unpatched vulnerability. Once inside, many modern
+ransomware operations do not encrypt immediately; instead the attacker spends time moving
+laterally through the network, identifying valuable systems and disabling backups, so that
+the eventual encryption causes maximum damage and the victim has fewer options for recovery
+without paying.
+
+Many ransomware operations today run on a "ransomware-as-a-service" model, in which the
+people who write the malware lease it to separate criminal affiliates who carry out the
+actual attacks, splitting the ransom payment between them. This has lowered the technical
+skill required to launch a ransomware attack and is a major reason the volume of attacks has
+grown. Defenses include offline, immutable backups that an attacker already inside the
+network cannot also encrypt or delete, network segmentation to slow lateral movement, prompt
+patching, and multi-factor authentication on remote access services, which are a common
+initial entry point.

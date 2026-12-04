@@ -1,0 +1,25 @@
+Zero Trust Architecture
+
+Zero trust is a security model built on the principle "never trust, always verify." It
+replaces the older perimeter-based model, which assumed that anything inside the corporate
+network was trustworthy and only traffic crossing the outer boundary needed to be checked.
+That older assumption breaks down once an attacker gets past the perimeter even once,
+whether through a phishing email, a stolen credential, or a compromised remote-access
+connection, because from that point on they are treated as fully trusted.
+
+Under a zero trust model, every single request to access a resource, whether it comes from
+inside the office network or from the public internet, is independently verified based on
+the identity of the user, the health and configuration of the device they are using, and the
+sensitivity of the specific resource being requested, rather than being granted simply
+because the request originated inside the network perimeter. Access is also granted on the
+principle of least privilege: a user or service is given only the specific access it needs
+for its task, and nothing more, which limits how much damage a single compromised account or
+device can cause.
+
+Implementing zero trust typically involves strong identity verification with multi-factor
+authentication, micro-segmentation of the network into small isolated zones instead of one
+large trusted internal network, continuous monitoring of device health and user behavior
+rather than a one-time login check, and encrypting traffic even between internal services
+that previously would have been considered safely "inside" the perimeter. Zero trust is best
+understood as an ongoing architectural philosophy and a direction to move in, not a single
+product that can be purchased and switched on.
